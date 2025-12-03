@@ -1,0 +1,72 @@
+body {
+  font-family: "Orbitron", sans-serif;
+  background-image: url("./images/bg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  background-color: rgb(57, 57, 57);
+  border-radius: 20%;
+  width: 400px;
+  height: auto;
+  position: relative;
+  left: 40%;
+}
+.title {
+  color: azure;
+}
+.first-date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  color: rgb(165, 165, 165);
+}
+
+input {
+  background-color: rgb(243, 174, 242);
+  padding: 10px 70px;
+}
+
+.result_text {
+  color: azure;
+}
+.second-date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+.btn_thumb {
+  display: flex;
+  gap: 50px;
+  flex-direction: row;
+}
+.button {
+  color: azure;
+  background-color: rgb(170, 101, 160);
+  border-radius: 35%;
+  padding: 10px 15px;
+  transition: transform ease-in 0.5s;
+}
+
+.button:hover,
+.button:focus {
+  transform: scale(1.2);
+}
+.result_thumb {
+  color: azure;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
